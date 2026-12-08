@@ -1,0 +1,5 @@
+1,Coffee,120.0
+5,toffee,100.0
+6,Tea,50.0
+7,Capucchino,150.0
+8,Black coffee,100.0
